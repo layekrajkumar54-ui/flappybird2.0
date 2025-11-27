@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="com.rajkumar.flappybird" version="1.0.0" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+    <name>Premium Flappy Bird</name>
+    <description>
+        A premium, modern take on the classic Flappy Bird game with stunning visuals and smooth animations
+    </description>
+    <author email="rajkumar@example.com" href="https://github.com/yourusername">
+        Rajkumar
+    </author>
+    
+    <content src="index.html" />
+    
+    <!-- Preferences -->
+    <preference name="Orientation" value="portrait" />
+    <preference name="Fullscreen" value="true" />
+    <preference name="BackgroundColor" value="0xff0f0c29" />
+    <preference name="StatusBarBackgroundColor" value="0xff667eea" />
+    <preference name="SplashScreenDelay" value="3000" />
+    <preference name="AutoHideSplashScreen" value="true" />
+    <preference name="DisallowOverscroll" value="true" />
+    <preference name="android-minSdkVersion" value="22" />
+    <preference name="android-targetSdkVersion" value="33" />
+    
+    <!-- Android Platform -->
+    <platform name="android">
+        <preference name="android-minSdkVersion" value="22" />
+        <preference name="android-targetSdkVersion" value="33" />
+        
+        <!-- Icons -->
+        <icon density="ldpi" src="www/icon-192.png" />
+        <icon density="mdpi" src="www/icon-192.png" />
+        <icon density="hdpi" src="www/icon-192.png" />
+        <icon density="xhdpi" src="www/icon-512.png" />
+        <icon density="xxhdpi" src="www/icon-512.png" />
+        <icon density="xxxhdpi" src="www/icon-512.png" />
+        
+        <!-- Splash Screens -->
+        <splash density="land-ldpi" src="www/icon-512.png" />
+        <splash density="land-mdpi" src="www/icon-512.png" />
+        <splash density="land-hdpi" src="www/icon-512.png" />
+        <splash density="land-xhdpi" src="www/icon-512.png" />
+        <splash density="port-ldpi" src="www/icon-512.png" />
+        <splash density="port-mdpi" src="www/icon-512.png" />
+        <splash density="port-hdpi" src="www/icon-512.png" />
+        <splash density="port-xhdpi" src="www/icon-512.png" />
+    </platform>
+    
+    <!-- Network Access -->
+    <access origin="*" />
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+    <allow-intent href="tel:*" />
+    <allow-intent href="sms:*" />
+    <allow-intent href="mailto:*" />
+    <allow-intent href="geo:*" />
+    
+    <!-- Android Specific -->
+    <platform name="android">
+        <allow-intent href="market:*" />
+    </platform>
+</widget>
